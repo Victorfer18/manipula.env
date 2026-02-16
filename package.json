@@ -1,0 +1,20 @@
+{
+  "name": "manipula-env",
+  "version": "1.0.0",
+  "description": "API HTTP para CRUD completo de arquivos .env",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "npx nodemon src/index.js"
+  },
+  "keywords": ["env", "dotenv", "api", "crud", "rest"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
